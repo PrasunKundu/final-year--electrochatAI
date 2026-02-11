@@ -1,0 +1,5 @@
+{
+  "name": "ElectroChat AI",
+  "description": "Industrial equipment monitoring dashboard with real-time manual simulation, deterministic rule engine diagnostics, and Gemini AI-powered root cause analysis for Transformers, PCC, MCC, and Induction Motors.",
+  "requestFramePermissions": []
+}
