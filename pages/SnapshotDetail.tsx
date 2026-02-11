@@ -146,7 +146,7 @@ export const SnapshotDetail: React.FC = () => {
   if (!snapshot) return null;
 
   return (
-    <div className="flex flex-col h-[calc(100vh-6rem)] gap-4 px-2 lg:px-0">
+    <div className="flex flex-col h-[calc(100vh-6rem)] gap-4 px-2 lg:px-0 overflow-hidden">
       
       {/* HUD BAR */}
       <div className="flex flex-wrap gap-4 items-stretch shrink-0">
@@ -233,7 +233,7 @@ export const SnapshotDetail: React.FC = () => {
           </div>
         </div>
 
-        {/* AI INTELLIGENCE CONSOLE (FULL HEIGHT EXPANDED) */}
+        {/* AI INTELLIGENCE CONSOLE (EXPANDED TO FULL HEIGHT) */}
         <div className="flex-[2] flex flex-col min-h-0 lg:max-w-[500px]">
           <div className="bg-industrial-800 flex-1 rounded-lg border border-industrial-700 flex flex-col overflow-hidden shadow-2xl relative">
             
@@ -255,7 +255,7 @@ export const SnapshotDetail: React.FC = () => {
               </button>
             </div>
             
-            {/* Messages Area - EXPANDED VIEWPORT */}
+            {/* Messages Area */}
             <div className="flex-1 overflow-y-auto p-5 space-y-6 custom-scrollbar bg-[#111418]">
               {chatMessages.length === 0 && !isAiLoading && (
                 <div className="flex flex-col items-center justify-center h-full text-center opacity-20">
@@ -274,7 +274,6 @@ export const SnapshotDetail: React.FC = () => {
                     ? 'bg-industrial-700 border-industrial-600 text-white rounded-br-none' 
                     : 'bg-industrial-900 border-industrial-700 text-gray-300 rounded-bl-none'
                   }`}>
-                    {/* Role Icon */}
                     <div className="flex items-center gap-2 mb-2 pb-2 border-b border-white/5 opacity-50">
                         <span className="text-[9px] font-black uppercase tracking-widest">
                             {msg.role === 'user' ? 'Engineering Lead' : 'Diagnostic AI'}
